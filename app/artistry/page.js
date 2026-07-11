@@ -25,7 +25,7 @@ export default function ArtistryPage() {
           <div className="md:col-span-7 order-2 md:order-1">
             <div className="aspect-[4/5] bg-surface-container-low relative overflow-hidden group rounded-lg">
               <img
-                alt="Pristine white high-gloss epoxy flooring"
+                alt="Pristine white high-gloss protective floor finish"
                 className="w-full h-full object-cover transition-transform duration-[2000ms] group-hover:scale-105"
                 src="/images/IMG_1007.jpeg"
               />
@@ -33,10 +33,10 @@ export default function ArtistryPage() {
             </div>
           </div>
           <div className="md:col-span-5 order-1 md:order-2 md:pt-24">
-            <h2 className="text-4xl font-serif mb-8 italic">Epoxy Coatings</h2>
+            <h2 className="text-4xl font-serif mb-8 italic">Durability &amp; Stain Protection</h2>
             <div className="space-y-8">
               <p className="font-body text-on-surface-variant leading-loose text-lg">
-                A seamless fusion of durability and crystalline clarity. Our epoxy systems are formulated to create depth, mirroring the aesthetic of natural obsidian or fluid stone.
+                A seamless fusion of long-term durability and crystalline clarity. Engineered to resist daily wear and staining, our finishes preserve their depth for years — mirroring the aesthetic of natural obsidian or fluid stone.
               </p>
             </div>
           </div>

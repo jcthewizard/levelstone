@@ -1,3 +1,3 @@
 # Levelstone USA
 
-Website for Levelstone USA / Premier Overlay LLC — premium cementitious overlay and epoxy flooring.
+Website for Levelstone USA — premium cementitious overlay flooring.

@@ -15,7 +15,7 @@ export default function Footer() {
         &copy; LEVEL STONE USA. CRAFTED FOR THE DISCERNING.
       </div>
       <div className="text-[0.55rem] tracking-[0.2em] uppercase text-stone-300 text-center">
-        Patent-Pending Technology &middot; Premier Overlay LLC
+        Patent-Pending Technology
       </div>
     </footer>
   );
