@@ -182,7 +182,7 @@ export default function InquiriesPage() {
           <div className="border-b border-outline-variant/20 pb-12">
             <h3 className="font-serif text-xl text-primary mb-4">How thick is Levelstone overlay?</h3>
             <p className="font-body text-on-surface-variant leading-relaxed">
-              Levelstone is on average &frac14;&rdquo; to &frac38;&rdquo; thick.
+              Levelstone is on average &frac14;&rdquo; to 3/8&rdquo; thick.
             </p>
           </div>
 
@@ -224,7 +224,7 @@ export default function InquiriesPage() {
           <div className="border-b border-outline-variant/20 pb-12">
             <h3 className="font-serif text-xl text-primary mb-4">We want heated floors, can Levelstone be heated?</h3>
             <p className="font-body text-on-surface-variant leading-relaxed">
-              Absolutely. We also offer electric radiant heat. This system we prep the existing surface, install the electric radiant heating then bury the wires with a self leveling underlayment. This will add about &frac38;&rdquo; height. Once underlayment is cured we start our Levelstone overlay process.
+              Absolutely. We also offer electric radiant heat. This system we prep the existing surface, install the electric radiant heating then bury the wires with a self leveling underlayment. This will add about 3/8&rdquo; height. Once underlayment is cured we start our Levelstone overlay process.
             </p>
           </div>
 
