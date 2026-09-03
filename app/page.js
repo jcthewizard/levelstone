@@ -56,43 +56,26 @@ export default function HomePage() {
           <div className="h-[1px] w-24 bg-primary/20"></div>
         </div>
         <div className="flex flex-col md:flex-row gap-8 px-12 lg:px-24">
-          {/* Large Gallery Card */}
-          <div className="flex-1 group">
-            <div className="aspect-[4/5] relative bg-surface-container-highest rounded-lg overflow-hidden">
-              <img
-                alt="Modern Living Room with Polished Floor"
-                className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
-                src="/images/IMG_1001.jpeg"
-              />
-              <div className="absolute bottom-0 left-0 p-8 bg-gradient-to-t from-black/60 to-transparent w-full text-white">
-                <p className="font-label text-xs uppercase tracking-widest opacity-80 mb-2">Commercial</p>
-                <h3 className="font-serif text-2xl italic">The Obsidian Atrium</h3>
-              </div>
+          <div className="flex-1 aspect-[16/9] relative overflow-hidden bg-surface-container-highest group rounded-lg">
+            <img
+              alt="The Solstice Gallery — polished concrete flooring in commercial space"
+              className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+              src="/images/DSC_3190.jpeg"
+            />
+            <div className="absolute bottom-0 left-0 p-6 bg-gradient-to-t from-black/60 to-transparent w-full text-white">
+              <p className="font-label text-xs uppercase tracking-widest opacity-80 mb-1">Residential</p>
+              <h3 className="font-serif text-xl italic">The Solstice Gallery</h3>
             </div>
           </div>
-          {/* Secondary Gallery Column */}
-          <div className="flex-1 flex flex-col gap-8 md:mt-24">
-            <div className="aspect-[16/9] relative overflow-hidden bg-surface-container-highest group rounded-lg">
-              <img
-                alt="The Solstice Gallery — polished concrete flooring in commercial space"
-                className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
-                src="/images/DSC_3190.jpeg"
-              />
-              <div className="absolute bottom-0 left-0 p-6 bg-gradient-to-t from-black/60 to-transparent w-full text-white">
-                <p className="font-label text-xs uppercase tracking-widest opacity-80 mb-1">Residential</p>
-                <h3 className="font-serif text-xl italic">The Solstice Gallery</h3>
-              </div>
-            </div>
-            <div className="aspect-[4/3] relative overflow-hidden bg-surface-container-highest group rounded-lg">
-              <img
-                alt="Executive Office Floor"
-                className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
-                src="/images/IMG_0198.jpeg"
-              />
-              <div className="absolute bottom-0 left-0 p-6 bg-gradient-to-t from-black/60 to-transparent w-full text-white">
-                <p className="font-label text-xs uppercase tracking-widest opacity-80 mb-1">Office</p>
-                <h3 className="font-serif text-xl italic">Prism Corporate Suite</h3>
-              </div>
+          <div className="flex-1 aspect-[4/3] relative overflow-hidden bg-surface-container-highest group rounded-lg">
+            <img
+              alt="Executive Office Floor"
+              className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+              src="/images/IMG_0198.jpeg"
+            />
+            <div className="absolute bottom-0 left-0 p-6 bg-gradient-to-t from-black/60 to-transparent w-full text-white">
+              <p className="font-label text-xs uppercase tracking-widest opacity-80 mb-1">Office</p>
+              <h3 className="font-serif text-xl italic">Prism Corporate Suite</h3>
             </div>
           </div>
         </div>
