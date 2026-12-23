@@ -1,23 +1,6 @@
-'use client';
-
-import { useState } from 'react';
+import InquiryForm from './InquiryForm';
 
 export default function InquiriesPage() {
-  const [submitted, setSubmitted] = useState(false);
-  const [projectType, setProjectType] = useState('Residential');
-
-  const handleSubmit = (e) => {
-    e.preventDefault();
-    const form = e.target;
-    const name = form.querySelector('input[type="text"]').value;
-    const vision = form.querySelector('textarea').value;
-    const subject = encodeURIComponent(`New ${projectType} Inquiry from ${name}`);
-    const body = encodeURIComponent(`Name: ${name}\nProject Type: ${projectType}\n\n${vision}`);
-    window.location.href = `mailto:Sean@levelstoneusa.com?subject=${subject}&body=${body}`;
-    setSubmitted(true);
-    setTimeout(() => setSubmitted(false), 3000);
-  };
-
   return (
     <div className="pt-32 pb-24 px-8 md:px-24 max-w-7xl mx-auto">
       {/* Hero Section */}
@@ -39,45 +22,7 @@ export default function InquiriesPage() {
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-24">
         {/* Left Column: Form */}
         <section className="lg:col-span-7">
-          {submitted ? (
-            <div className="p-12 bg-surface-container-low rounded-lg border-l-4 border-secondary text-center h-full flex flex-col justify-center">
-              <span className="material-symbols-outlined text-5xl text-secondary mb-4">check_circle</span>
-              <h3 className="font-serif text-3xl mb-2">Inquiry Received</h3>
-              <p className="font-body text-on-surface-variant">Our concierge will be in touch shortly to discuss your vision.</p>
-            </div>
-          ) : (
-            <form className="space-y-12" onSubmit={handleSubmit}>
-              <div className="group">
-                <label className="block font-label text-[10px] uppercase tracking-[0.3em] text-on-surface-variant mb-4">Full Name</label>
-                <input required className="w-full bg-transparent border-0 border-b border-outline-variant/30 py-4 focus:ring-0 focus:outline-none focus:border-primary px-0 font-serif text-2xl placeholder:text-stone-300 transition-all duration-400" placeholder="Julian Vane" type="text" />
-              </div>
-              <div className="group">
-                <label className="block font-label text-[10px] uppercase tracking-[0.3em] text-on-surface-variant mb-4">Project Type</label>
-                <div className="flex flex-wrap gap-4 mt-2">
-                  {['Residential', 'Commercial', 'Custom'].map((type) => (
-                    <button
-                      key={type}
-                      className={`px-6 py-3 font-label text-[10px] uppercase tracking-widest rounded-lg transition-colors ${projectType === type ? 'bg-primary text-on-primary' : 'bg-surface-container-highest text-on-surface hover:bg-stone-200'}`}
-                      type="button"
-                      onClick={() => setProjectType(type)}
-                    >
-                      {type}
-                    </button>
-                  ))}
-                </div>
-              </div>
-              <div className="group">
-                <label className="block font-label text-[10px] uppercase tracking-[0.3em] text-on-surface-variant mb-4">Your Vision</label>
-                <textarea required className="w-full bg-transparent border-0 border-b border-outline-variant/30 py-4 focus:ring-0 focus:outline-none focus:border-primary px-0 font-serif text-2xl placeholder:text-stone-300 transition-all duration-400" placeholder="Describe the atmosphere and materials..." rows={4}></textarea>
-              </div>
-              <div className="pt-8">
-                <button className="w-full md:w-auto px-16 py-6 bg-primary text-on-primary font-label text-xs uppercase tracking-[0.3em] hover:opacity-90 transition-all duration-400 flex items-center justify-center gap-4 rounded-lg" type="submit">
-                  Submit Inquiry
-                  <span className="material-symbols-outlined text-sm">arrow_forward</span>
-                </button>
-              </div>
-            </form>
-          )}
+          <InquiryForm />
         </section>
 
         {/* Right Column: Details & Map */}

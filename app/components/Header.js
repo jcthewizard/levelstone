@@ -27,21 +27,22 @@ export default function Header() {
         <Link href="/" className="font-logo text-2xl text-black tracking-widest uppercase">
           LEVELSTONE
         </Link>
-        <div className="hidden md:flex gap-12 items-center">
+        <div className="hidden xl:flex gap-10 items-center">
           <Link className={getLinkClass("/")} href="/">Home</Link>
           <Link className={getLinkClass("/gallery")} href="/gallery">The Gallery</Link>
           <Link className={getLinkClass("/artistry")} href="/artistry">Our Artistry</Link>
           <Link className={getLinkClass("/testimonials")} href="/testimonials">Testimonials</Link>
+          <Link className={getLinkClass("/installers")} href="/installers">Become an Installer</Link>
           <Link className={getLinkClass("/inquiries")} href="/inquiries">Inquiries</Link>
         </div>
         <Link
           href="/inquiries"
-          className="bg-primary text-on-primary px-8 py-3 text-xs tracking-[0.2em] uppercase font-label hover:opacity-90 transition-opacity duration-400 rounded-lg hidden md:block"
+          className="bg-primary text-on-primary px-8 py-3 text-xs tracking-[0.2em] uppercase font-label hover:opacity-90 transition-opacity duration-400 rounded-lg hidden xl:block"
         >
           Consultations
         </Link>
         <button
-          className="md:hidden flex items-center"
+          className="xl:hidden flex items-center"
           onClick={() => setMenuOpen(!menuOpen)}
           aria-label="Toggle menu"
         >
@@ -53,12 +54,13 @@ export default function Header() {
 
       {/* Mobile Menu Overlay */}
       <div
-        className={`fixed inset-0 z-40 bg-[#faf9f5] flex flex-col items-center justify-center gap-8 transition-all duration-400 md:hidden ${menuOpen ? 'opacity-100 visible' : 'opacity-0 invisible'}`}
+        className={`fixed inset-0 z-40 bg-[#faf9f5] flex flex-col items-center justify-center-safe gap-6 pt-24 pb-8 overflow-y-auto overscroll-contain transition-all duration-400 xl:hidden ${menuOpen ? 'opacity-100 visible' : 'opacity-0 invisible'}`}
       >
         <Link className={getMobileLinkClass("/")} href="/" onClick={() => setMenuOpen(false)}>Home</Link>
         <Link className={getMobileLinkClass("/gallery")} href="/gallery" onClick={() => setMenuOpen(false)}>The Gallery</Link>
         <Link className={getMobileLinkClass("/artistry")} href="/artistry" onClick={() => setMenuOpen(false)}>Our Artistry</Link>
         <Link className={getMobileLinkClass("/testimonials")} href="/testimonials" onClick={() => setMenuOpen(false)}>Testimonials</Link>
+        <Link className={getMobileLinkClass("/installers")} href="/installers" onClick={() => setMenuOpen(false)}>Become an Installer</Link>
         <Link className={getMobileLinkClass("/inquiries")} href="/inquiries" onClick={() => setMenuOpen(false)}>Inquiries</Link>
         <Link
           href="/inquiries"

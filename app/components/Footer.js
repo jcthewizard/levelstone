@@ -8,6 +8,7 @@ export default function Footer() {
         <Link className="text-xs tracking-[0.2em] uppercase text-stone-400 hover:text-black transition-colors duration-400" href="/gallery">The Gallery</Link>
         <Link className="text-xs tracking-[0.2em] uppercase text-stone-400 hover:text-black transition-colors duration-400" href="/artistry">Our Artistry</Link>
         <Link className="text-xs tracking-[0.2em] uppercase text-stone-400 hover:text-black transition-colors duration-400" href="/testimonials">Testimonials</Link>
+        <Link className="text-xs tracking-[0.2em] uppercase text-stone-400 hover:text-black transition-colors duration-400" href="/installers">Become an Installer</Link>
         <Link className="text-xs tracking-[0.2em] uppercase text-stone-400 hover:text-black transition-colors duration-400" href="/inquiries">Inquiries</Link>
         <a className="text-xs tracking-[0.2em] uppercase text-stone-400 hover:text-black transition-colors duration-400" href="/inquiries#faq">FAQ</a>
       </div>
