@@ -3,8 +3,10 @@ import Header from './components/Header';
 import Footer from './components/Footer';
 
 export const metadata = {
+  metadataBase: new URL('https://levelstoneusa.com'),
   title: 'Level Stone USA | Architectural Concrete',
   description: 'Transforming raw architectural elements into seamless, high-performance masterpieces.',
+  openGraph: { siteName: 'Levelstone', type: 'website' },
 };
 
 export default function RootLayout({ children }) {

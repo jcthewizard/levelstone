@@ -7,6 +7,8 @@ export const metadata = {
   title: 'Become a Certified Levelstone Installer | Level Stone USA',
   description:
     'We’re setting up a program to train and certify independent contractors. Join the interest list and we’ll contact you when there’s news.',
+  // Link previews show the site name separately, so this title leaves it out.
+  openGraph: { title: 'Become a Certified Levelstone Installer', siteName: 'Levelstone', type: 'website' },
 };
 
 const photos = [
